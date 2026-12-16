@@ -501,12 +501,8 @@ O sistema utiliza **JSON Web Tokens** para autenticação:
 
 ## 📄 Licença
 
-<<<<<<< HEAD
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-=======
-Este projeto foi desenvolvido para **fins educacionais** como parte da disciplina de Arquitetura de Software.
 
->>>>>>> 98e7dc6fe4b1988e1729cfdd7b2ea86b37116d4a
 ---
 
 *Última atualização: Junho/2026*
